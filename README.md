@@ -57,6 +57,14 @@
 ### GitHub Activity
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agrawalnishu131-boop/agrawalnishu131-boop/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/agrawalnishu131-boop/agrawalnishu131-boop/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/agrawalnishu131-boop/agrawalnishu131-boop/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=agrawalnishu131-boop&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
