@@ -53,6 +53,7 @@
 
 ### Featured Projects
 
+- **[Pomodoro Timer & Study Hub](https://agrawalnishu131-boop.github.io/pomodoro-timer/)** ([Repo](https://github.com/agrawalnishu131-boop/pomodoro-timer)) — Offline-first Pomodoro timer & study workspace PWA built with vanilla HTML, CSS, and JavaScript featuring presets, streaks, heatmaps, subject syllabi, exam countdowns, and spaced repetition.
 - **Emergency Response & Routing System** — Real-time ambulance dispatch platform with GPS tracking, OpenStreetMap/OSRM routing, and Green Wave traffic preemption via Socket.IO.
 - **JanMitra AI** — AI-powered civic grievance management concept (SIH Internal Hackathon, PS ID: `1516`).
 - **[Personal Portfolio](https://agrawalnishu131-boop.github.io/Portfolio/)** — Responsive single-page portfolio with sky-to-moon theme toggle, magnetic ruler navigation, and scroll-reveal animations.
