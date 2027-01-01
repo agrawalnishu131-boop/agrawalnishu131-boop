@@ -53,7 +53,6 @@
 
 ### Featured Projects
 
-- **YouTube Study Helper (AI Lecture Summarizer)** — Full-stack YouTube lecture summarizer with FastAPI/Python (`google-genai`, `yt-dlp`, `youtube-transcript-api`), React 19 + Vite + Tailwind CSS (Markdown/KaTeX notes), and a Manifest V3 Chrome extension.
 - **Emergency Response & Routing System** — Real-time ambulance dispatch platform with GPS tracking, OpenStreetMap/OSRM routing, and Green Wave traffic preemption via Socket.IO.
 - **JanMitra AI** — AI-powered civic grievance management concept (SIH Internal Hackathon, PS ID: `1516`).
 - **[Personal Portfolio](https://agrawalnishu131-boop.github.io/Portfolio/)** — Responsive single-page portfolio with sky-to-moon theme toggle, magnetic ruler navigation, and scroll-reveal animations.
