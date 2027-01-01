@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:565bac&height=190&section=header&text=Nishu%20Agrawal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%40%20PSIT%20Kanpur%20%7C%20Developer%20%26%20Problem%20Solver&descAlignY=60&descSize=18" width="100%" alt="Nishu Agrawal Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:565bac&height=180&section=header&text=Nishu%20Agrawal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20at%20PSIT%20Kanpur&descAlignY=60&descSize=20" width="100%" alt="Nishu Agrawal Header" />
 </div>
 
 <p align="center">
@@ -57,8 +57,12 @@
 ### GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=agrawalnishu131-boop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agrawalnishu131-boop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=agrawalnishu131-boop&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/agrawalnishu131-boop?style=for-the-badge&color=565bac&labelColor=0f172a" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/agrawalnishu131-boop?style=for-the-badge&color=7c82d6&labelColor=0f172a" alt="Stars" />
 </p>
 
 <p align="center">
