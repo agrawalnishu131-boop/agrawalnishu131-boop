@@ -12,6 +12,7 @@
   <a href="https://agrawalnishu131-boop.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-565bac?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nishu-agrawal-899783439/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:agrawalnishu131@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <img src="https://komarev.com/ghpvc/?username=agrawalnishu131-boop&color=7c82d6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -34,12 +35,18 @@
 
 ---
 
-### Competitive Programming Profiles
+### Live Coding Profiles
 
 <p align="center">
   <a href="https://www.hackerrank.com/profile/cs2o_2514086"><img src="https://img.shields.io/badge/HackerRank-cs2o__2514086_(3%E2%98%85)-16a34a?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="https://leetcode.com/u/nishu1824/"><img src="https://img.shields.io/badge/LeetCode-nishu1824_(34_solved)-ef4444?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/nishu1824"><img src="https://img.shields.io/badge/Codeforces-nishu1824_(18_solved)-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/u/nishu1824/"><img src="https://img.shields.io/badge/LeetCode-nishu1824-ef4444?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/nishu1824"><img src="https://img.shields.io/badge/Codeforces-nishu1824-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/nishu1824/">
+    <img src="https://leetcard.jacoblin.cool/nishu1824?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Live LeetCode Card" />
+  </a>
 </p>
 
 ---
@@ -54,7 +61,14 @@
 
 ---
 
-### GitHub Activity
+### Dynamic GitHub Activity
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/agrawalnishu131-boop?style=for-the-badge&color=565bac&labelColor=0f172a" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/agrawalnishu131-boop?style=for-the-badge&color=7c82d6&labelColor=0f172a" alt="Stars" />
+  <img src="https://img.shields.io/github/last-commit/agrawalnishu131-boop/Portfolio?style=for-the-badge&color=22c55e&labelColor=0f172a&label=PORTFOLIO+UPDATED" alt="Portfolio Last Commit" />
+  <img src="https://img.shields.io/github/repo-size/agrawalnishu131-boop/Portfolio?style=for-the-badge&color=3b82f6&labelColor=0f172a&label=PORTFOLIO+SIZE" alt="Portfolio Size" />
+</p>
 
 <p align="center">
   <picture>
@@ -69,8 +83,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/agrawalnishu131-boop?style=for-the-badge&color=565bac&labelColor=0f172a" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/agrawalnishu131-boop?style=for-the-badge&color=7c82d6&labelColor=0f172a" alt="Stars" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=agrawalnishu131-boop&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=7c82d6&line=565bac&point=ffffff" width="100%" alt="GitHub Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
 </p>
 
 <p align="center">
